@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Furnitures | Booking</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="booking.css" />
+</head>
+<body>
+  <header>
+    <div class="head-container">
+      <div class="logo-container">
+        <a href="index.html"><h1 data-lang="logo">Luxury Furnitures</h1></a>
+      </div>
+
+      <div class="lang-links">
+        <div class="links-container">
+          <button><i class="fas fa-bars" data-lang="menu_toggle"></i></button>
+          <nav class="menu">
+            <a href="index.html" data-lang="menu_home">Home</a>
+            <a href="product.html" data-lang="menu_products">Products</a>
+            <a href="about.html" data-lang="menu_about">About</a>
+            <a href="contact.html" data-lang="menu_contact">Contact</a>
+            <a href="booking.html">Book</a>
+          </nav>
+        </div>
+
+        <div class="language">
+          <button class="language-btn" data-lang="language_btn">Lang&nbsp;<i class="fa-solid fa-angle-down"></i></button>
+          <div name="language" id="language-select">
+            <button onclick="changeLanguage('en')" data-lang="lang_en">English</button>
+            <button onclick="changeLanguage('kis')" data-lang="lang_kis">Kiswahili</button>
+            <button onclick="changeLanguage('fr')" data-lang="lang_fr">French</button>
+            <button onclick="changeLanguage('es')" data-lang="lang_es">Spanish</button>
+            <button onclick="changeLanguage('chi')" data-lang="lang_chi">Chinese</button>
+            <button onclick="changeLanguage('jpn')" data-lang="lang_jpn">Japanese</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Booking Hero -->
+  <section class="booking-hero">
+    <img src="furniture image/sofa4.webp" alt="Luxury furniture background" />
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Book Your Order</h1>
+      <p>Reserve a consultation or schedule a delivery request. We will confirm your booking shortly.</p>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section class="booking-wrapper">
+    <aside class="booking-aside">
+      <h2>Why book with us?</h2>
+      <ul>
+        <li><i class="fa-solid fa-badge-check"></i> Premium quality products</li>
+        <li><i class="fa-solid fa-truck"></i> Fast delivery options</li>
+        <li><i class="fa-solid fa-couch"></i> Expert setup available</li>
+        <li><i class="fa-solid fa-shield"></i> Warranty & aftercare</li>
+      </ul>
+      <div class="aside-card">
+        <i class="fa-solid fa-phone"></i>
+        <div>
+          <strong>Need help?</strong>
+          <p>Call us: +254 706 145 498</p>
+        </div>
+      </div>
+    </aside>
+
+    <form id="booking-form" class="booking-form" novalidate>
+      <div class="form-head">
+        <h2>Booking Details</h2>
+        <p>Fill in your details and we’ll take it from there.</p>
+      </div>
+
+      <div class="grid">
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" name="fullName" type="text" placeholder="John Doe" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+254 700 000 000" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category" name="category" required>
+            <option value="" disabled selected>Select a category</option>
+            <option value="Sofa">Sofa</option>
+            <option value="Bed">Bed</option>
+            <option value="Dining Set">Dining Set</option>
+            <option value="Sideboard">Sideboard</option>
+            <option value="Office Furniture">Office Furniture</option>
+            <option value="Luxury Chair">Luxury Chair</option>
+          </select>
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="product">Product (optional)</label>
+          <input id="product" name="product" type="text" placeholder="e.g., Modern Luxury Sofa" />
+        </div>
+
+        <div class="field">
+          <label for="quantity">Quantity</label>
+          <input id="quantity" name="quantity" type="number" min="1" step="1" value="1" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="date">Preferred Date</label>
+          <input id="date" name="date" type="date" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="time">Preferred Time</label>
+          <input id="time" name="time" type="time" />
+        </div>
+
+        <div class="field wide">
+          <label for="address">Delivery Address</label>
+          <textarea id="address" name="address" rows="3" placeholder="Street, house number, apartment, etc." required></textarea>
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="city">City</label>
+          <input id="city" name="city" type="text" placeholder="Nairobi" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="field wide">
+          <label for="notes">Additional Notes (optional)</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Any special instructions"></textarea>
+        </div>
+
+        <div class="field">
+          <label>Preferred Contact</label>
+          <div class="radio-group">
+            <label><input type="radio" name="contactMethod" value="Phone" checked /> Phone</label>
+            <label><input type="radio" name="contactMethod" value="Email" /> Email</label>
+            <label><input type="radio" name="contactMethod" value="WhatsApp" /> WhatsApp</label>
+          </div>
+        </div>
+
+        <div class="field wide terms">
+          <label>
+            <input type="checkbox" id="agree" required /> I agree to the terms and privacy policy
+          </label>
+          <small class="error"></small>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="primary">Confirm Booking</button>
+        <a class="secondary" href="product.html">Continue Shopping</a>
+      </div>
+
+      <div id="booking-success" class="success hidden">
+        <i class="fa-solid fa-circle-check"></i>
+        <h3>Booking received</h3>
+        <p>Thank you! We will contact you shortly to confirm your order.</p>
+        <a href="index.html" class="go-home">Go Home</a>
+      </div>
+    </form>
+  </section>
+
+  <!-- Footer (same as other pages) -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="furniture image/luxary3.png" alt="Luxury Furnitures" data-lang="footer_logo_img">
+        <h1 data-lang="footer_logo_title">Luxury Furnitures</h1>
+      </div>
+
+      <div class="quick-links">
+        <h1 data-lang="footer_quick_links">Quick links</h1>
+        <div class="footer-links">
+          <a href="index.html" data-lang="menu_home">Home</a>
+          <a href="product.html" data-lang="menu_products">Products</a>
+          <a href="about.html" data-lang="menu_about">About</a>
+          <a href="contact.html" data-lang="menu_contact">Contact</a>
+          <a href="booking.html">Book</a>
+        </div>
+      </div>
+
+      <div class="social-network">
+        <h1 data-lang="footer_find_us">Find us</h1>
+        <div class="footer-network">
+          <a href="https://www.facebook.com/Luxuryfurniture120/"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://wa.me/25406145498"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://t.me/luxurylinefurniture"><i class="fa-brands fa-telegram"></i></a>
+          <a href="https://www.instagram.com/luxurylinefurniture/"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/tag/luxuryfurniture"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://www.linkedin.com/company/luxuryfurniture"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://www.youtube.com/hashtag/luxuryfurniture"><i class="fa-brands fa-youtube"></i></a>
+          <a href="mailto:royferdinard8@gmail.com?subject=Hello&body=You%20want%20to%20shop"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:254706145498"><i class="fa-solid fa-mobile"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-letter">
+        <h1 data-lang="footer_subscribe_title">Subscribe</h1>
+        <p data-lang="footer_subscribe_text">Subscribe to our newsletter to get updated with the latest products that we offer.</p>
+        <div class="footer-input-and-button">
+          <input type="email" placeholder="Enter email address" data-lang="footer_subscribe_input">
+          <button type="submit" data-lang="footer_subscribe_button"><i class="fa-solid fa-paperplane"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <p class="copy" data-lang="footer_copy">&copy;2026 Luxury Furnitures. All Rights Reserved</p>
+  </footer>
+
+  <script src="booking.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>

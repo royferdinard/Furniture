@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="title">Luxury Furnitures</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!--header-->
+    <header>
+        <div class="head-container">
+            <div class="logo-container">
+                <a href="index.html"><h1 data-lang="logo">Luxury Furnitures</h1></a>
+            </div>
+
+            <div class="lang-links">
+                <div class="links-container">
+                    <button><i class="fas fa-bars" data-lang="menu_toggle"></i></button>
+                    <nav class="menu">
+                       <a href="index.html" data-lang="menu_home">Home</a>
+                        <a href="product.html" data-lang="menu_products">Products</a>
+                        <a href="about.html" data-lang="menu_about">About</a>
+                        <a href="contact.html" data-lang="menu_contact">Contact</a>
+                        <a href="booking.html">Book</a>
+                    </nav>
+                </div>
+
+                <div class="language">
+                        <button class="language-btn" data-lang="language_btn">Lang&nbsp;<i class="fa-solid fa-angle-down"></i></button>
+                        <div name="language" id="language-select">
+                            <button onclick="changeLanguage('en')" data-lang="lang_en">English</button>
+                            <button onclick="changeLanguage('kis')" data-lang="lang_kis">Kiswahili</button>
+                            <button onclick="changeLanguage('fr')" data-lang="lang_fr">French</button>
+                            <button onclick="changeLanguage('es')" data-lang="lang_es">Spanish</button>
+                            <button onclick="changeLanguage('chi')" data-lang="lang_chi">Chinese</button>
+                            <button onclick="changeLanguage('jpn')" data-lang="lang_jpn">Japanese</button>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </header>
+
+    <!--hero-->
+    <div class="hero-container">
+        <div class="hero-slides">
+            <div class="slide active">
+                <img src="furniture image/luxary4.png" alt="Elegant Living Room Furniture" data-lang="hero_1_alt">
+                <div class="slide-content">
+                    <h2 data-lang="hero_1_title">Elegant Living Room Sets</h2>
+                    <p data-lang="hero_1_text">Discover our exquisite collection of living room furniture that combines comfort and style.</p>
+                    <div class="links">
+                          <a href="product.html" class="btn" data-lang="hero_1_shop">Shop Now</a>
+                        <a href="about.html" class="lrn" data-lang="hero_1_learn">Contact us</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="furniture image/bed.png" alt="Modern Bedroom Furniture" data-lang="hero_2_alt">
+                <div class="slide-content">
+                    <h2 data-lang="hero_2_title">Modern Bedroom Designs</h2>
+                    <p data-lang="hero_2_text">Transform your bedroom into a sanctuary with our modern and luxurious furniture pieces.</p>
+                    <div class="links">
+                          <a href="product.html" class="btn" data-lang="hero_1_shop">Shop Now</a>
+                        <a href="about.html" class="lrn" data-lang="hero_1_learn">Contact us</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="furniture image/non-background-dinning.png" alt="Stylish Dining Room Furniture" data-lang="hero_3_alt">
+                <div class="slide-content">
+                    <h2 data-lang="hero_3_title">Stylish Dining Room Sets</h2>
+                    <p data-lang="hero_3_text">Elevate your dining experience with our stylish and functional dining room furniture.</p>
+                    <div class="links">
+                       <a href="product.html" class="btn" data-lang="hero_1_shop">Shop Now</a>
+                        <a href="about.html" class="lrn" data-lang="hero_1_learn">Contact us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-controls">
+            <span class="prev" data-lang="hero_prev"><i class="fas fa-chevron-left"></i></span>
+            <span class="next" data-lang="hero_next"><i class="fas fa-chevron-right"></i></span>
+        </div>
+    </div>
+
+    <!--core values-->
+    <div class="core-value-head">
+        <h2 data-lang="core_values_title">Our Core Values</h2>
+        <hr>
+        <p data-lang="core_values_text">At Luxary Furnitures, we are committed to delivering exceptional quality, unparalleled customer service, and innovative designs that enhance your living spaces. Explore our values.</p>
+    </div>
+
+    <!--value-cards-->
+    <div class="values-cards">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <div class="rates" >
+                <i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i>
+            </div>
+            <h3 data-lang="card1_title">Quality Craftsmanship</h3>
+            <hr>
+            <p data-lang="card1_text">We believe true furniture-making is an art rooted in skill, patience, and experience. Every piece we create reflects a commitment to precision, from the selection of raw materials to the final finish. Our craftsmanship honors traditional techniques while embracing modern methods, ensuring each product meets the highest standards of construction, durability, and beauty. We take pride in creating furniture that tells a story of care, expertise, and excellence.</p>
+            <div class="card-links">
+                <a href="product.html" class="product" data-lang="card1_product">Our product</a>
+                <a href="" class="Learn" data-lang="card1_learn">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <div class="rates" >
+                <i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i>
+            </div>
+            <h3 data-lang="card2_title">Quality First</h3>
+            <hr>
+            <p data-lang="card2_text">Quality is the foundation of everything we do. We carefully choose premium materials, partner with trusted suppliers, and enforce rigorous quality checks at every stage of production. Our furniture is designed to withstand daily use while maintaining its appearance and comfort over time. By prioritizing quality, we ensure our customers receive products that deliver long-term value and reliability.</p>
+            <div class="card-links">
+                <a href="product.html" class="product" data-lang="card1_product">Our product</a>
+                <a href="" class="Learn" data-lang="card1_learn">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <div class="rates" >
+                <i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i>
+            </div>
+            <h3 data-lang="card3_title">Sustainability</h3>
+            <hr>
+            <p data-lang="card3_text">We are committed to responsible practices that minimize our environmental impact. From sourcing sustainable materials to reducing waste and improving energy efficiency, we strive to protect natural resources for future generations. Our designs emphasize longevity over disposability, encouraging mindful consumption. Sustainability guides our decisions, ensuring we create furniture that is environmentally responsible.</p>
+            <div class="card-links">
+                 <a href="product.html" class="product" data-lang="card1_product">Our product</a>
+                <a href="" class="Learn" data-lang="card1_learn">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+            <div class="rates" >
+                <i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i>
+            </div>
+            <h3 data-lang="card4_title">Timeless Design</h3>
+            <hr>
+            <p data-lang="card4_text">We design furniture that goes beyond trends and seasonal styles. Our focus is on clean lines, balanced proportions, and enduring aesthetics that complement a wide range of interiors. Timeless design allows our products to remain relevant for years, adapting seamlessly as lifestyles and spaces evolve. This approach ensures our furniture remains a lasting part of our customers’ homes.</p>
+            <div class="card-links">
+                <a href="product.html" class="product" data-lang="card1_product">Our product</a>
+                <a href="" class="Learn" data-lang="card1_learn">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card">
+            <div class="rates" >
+                <i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i>
+            </div>
+            <h3 data-lang="card5_title">Customer Commitment</h3>
+            <hr>
+            <p data-lang="card5_text">Our customers are at the heart of every decision we make. We listen carefully to their needs, preferences, and feedback, using these insights to improve our products and services. From the first interaction to long after purchase, we aim to provide a seamless, respectful, and reliable experience. Building trust and long-term relationships is more important to us than short-term sales.</p>
+            <div class="card-links">
+               <a href="product.html" class="product" data-lang="card1_product">Our product</a>
+                <a href="" class="Learn" data-lang="card1_learn">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="card">
+            <div class="rates" >
+                <i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i>
+            </div>
+            <h3 data-lang="card6_title">Comfort & Function</h3>
+            <hr>
+            <p data-lang="card6_text">Furniture should enhance everyday living, not complicate it. We prioritize ergonomics, usability, and comfort in every design, ensuring our pieces support real lifestyles. Each product is thoughtfully engineered to serve a clear purpose while providing physical comfort and ease of use. We believe that true luxury lies in furniture that feels effortless and intuitive.</p>
+            <div class="card-links">
+                <a href="product.html" class="product" data-lang="card1_product">Our product</a>
+                <a href="" class="Learn" data-lang="card1_learn">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="card">
+            <div class="rates" >
+                <i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i>
+            </div>
+            <h3 data-lang="card7_title">Innovation</h3>
+            <hr>
+            <p data-lang="card7_text">We continuously explore new ideas, materials, and technologies to improve how furniture is designed and used. Innovation allows us to create smarter solutions that respond to changing spaces, lifestyles, and expectations. By combining creativity with practicality, we evolve our collections while maintaining our core commitment to quality and craftsmanship.</p>
+            <div class="card-links">
+                <a href="product.html" class="product" data-lang="card1_product">Our product</a>
+                <a href="" class="Learn" data-lang="card1_learn">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="card">
+            <div class="rates" >
+                <i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i>
+            </div>
+            <h3 data-lang="card8_title">Integrity</h3>
+            <hr>
+            <p data-lang="card8_text">Integrity guides our actions, decisions, and relationships. We operate with honesty, transparency, and accountability in all aspects of our business. From ethical sourcing and fair labor practices to clear communication with customers and partners, we believe doing the right thing builds lasting trust.</p>
+            <div class="card-links">
+               <a href="product.html" class="product" data-lang="card1_product">Our product</a>
+                <a href="" class="Learn" data-lang="card1_learn">Buy Now</a>
+            </div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="card">
+            <div class="rates" >
+                <i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i><i class="fas fa-gem"></i>
+            </div>
+            <h3 data-lang="card9_title">Durability</h3>
+            <hr>
+            <p data-lang="card9_text">We design furniture to endure daily use and the test of time. Strong construction, high-quality materials, and careful engineering ensure our products maintain their structure and performance for years. Durability reduces waste, supports sustainability, and delivers long-term value to our customers.</p>
+            <div class="card-links">
+                <a href="product.html" class="product" data-lang="card1_product">Our product</a>
+                <a href="" class="Learn" data-lang="card1_learn">Buy Now</a>
+            </div>
+        </div>
+
+    </div> <!-- End of values-cards -->
+
+
+
+<div class="futured-program-head">
+    <h1 data-lang="featured_products_title">Featured Products</h1>
+    <hr>
+    <p data-lang="featured_products_text">
+        Explore our luxury products
+    </p>
+</div>
+
+<!-- Signature Luxury Bed -->
+<div class="product-container">
+    <div class="productdetails">
+        <h2 data-lang="product1_title">The Signature Luxury Bed</h2>
+        <hr>
+        <p data-lang="product1_desc1">
+            An understated expression of luxury, the Signature Luxury Bed is designed for refined living. Crafted with premium materials and exceptional attention to detail, it offers a perfect balance of comfort, durability, and timeless design. Its elegant proportions and soft upholstery create a calm, sophisticated presence that elevates any bedroom space.
+        </p>
+        <p data-lang="product1_desc2">
+            Built to last and designed to endure changing trends, this piece reflects our commitment to quality craftsmanship and effortless comfort. Every detail is intentional, every finish refined — a true investment in everyday luxury.
+        </p>
+        <ul>
+            <li data-lang="product1_feature1">Handcrafted with premium materials</li>
+            <li data-lang="product1_feature2">Elegant upholstered headboard</li>
+            <li data-lang="product1_feature3">Exceptional comfort and support</li>
+            <li data-lang="product1_feature4">Timeless design with modern refinement</li>
+        </ul>
+        <div class="purchase-links">
+            <a href="product.html" id="details" data-lang="product1_details">Product Details</a>
+            <a href="booking.html" id="Buy" data-lang="product1_buy">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-slides">
+        <div class="goods active"><img src="furniture image/bed1.jfif" alt="The Signature Luxury Bed" data-lang="product1_img_alt1"></div>
+        <div class="goods"><img src="furniture image/bed2.jpg" alt="The Signature Luxury Bed" data-lang="product1_img_alt2"></div>
+        <div class="goods"><img src="furniture image/bed3.jpg" alt="The Signature Luxury Bed" data-lang="product1_img_alt3"></div>
+        <div class="goods"><img src="furniture image/bed4.webp" alt="The Signature Luxury Bed" data-lang="product1_img_alt4"></div>
+        <div class="goods"><img src="furniture image/bed5.webp" alt="The Signature Luxury Bed" data-lang="product1_img_alt5"></div>
+        <div class="goods"><img src="furniture image/bed6.jpg" alt="The Signature Luxury Bed" data-lang="product1_img_alt6"></div>
+        <div class="goods"><img src="furniture image/bed7.webp" alt="The Signature Luxury Bed" data-lang="product1_img_alt7"></div>
+    </div>
+</div>
+
+<!-- Grand Lounge Sofa -->
+<div class="product-container">
+    <div class="productdetails">
+        <h2 data-lang="product2_title">The Grand Lounge Sofa</h2>
+        <hr>
+        <p data-lang="product2_desc1">
+            The Grand Lounge Sofa combines modern elegance with unparalleled comfort, making it the centerpiece of any living space. Its deep, generous seating is upholstered in premium fabrics, hand-selected for texture and durability. Each cushion is crafted to provide both support and softness, ensuring long-lasting relaxation. The sleek, tailored silhouette exudes sophistication while remaining understated, fitting seamlessly into luxury interiors. Hand-finished detailing enhances its visual appeal, reflecting meticulous craftsmanship. Designed for everyday use yet retaining its refined character, it balances function and style effortlessly. A statement piece that embodies both comfort and elegance.
+        </p>
+        <ul>
+            <li data-lang="product2_feature1">Plush, deep seating for maximum comfort</li>
+            <li data-lang="product2_feature2">Premium hand-selected fabrics</li>
+            <li data-lang="product2_feature3">Tailored, modern silhouette</li>
+            <li data-lang="product2_feature4">Durable cushion construction</li>
+        </ul>
+        <div class="purchase-links">
+            <a href="product.html" id="details" data-lang="product1_details">Product Details</a>
+            <a href="booking.html" id="Buy" data-lang="product1_buy">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-slides">
+        <div class="good active"><img src="furniture image/sofa.webp" alt="The Grand Lounge Sofa" data-lang="product2_img_alt1"></div>
+        <div class="good"><img src="furniture image/sofa3.webp" alt="The Grand Lounge Sofa" data-lang="product2_img_alt2"></div>
+        <div class="good"><img src="furniture image/sofa10.webp" alt="The Grand Lounge Sofa" data-lang="product2_img_alt3"></div>
+        <div class="good"><img src="furniture image/sofa11.webp" alt="The Grand Lounge Sofa" data-lang="product2_img_alt4"></div>
+        <div class="good"><img src="furniture image/sofa12.webp" alt="The Grand Lounge Sofa" data-lang="product2_img_alt5"></div>
+        <div class="good"><img src="furniture image/sofa3.webp" alt="The Grand Lounge Sofa" data-lang="product2_img_alt6"></div>
+        <div class="good"><img src="furniture image/sofa2.webp" alt="The Grand Lounge Sofa" data-lang="product2_img_alt7"></div>
+    </div>
+</div>
+
+<!-- Office Furniture -->
+<div class="product-container">
+    <div class="product-slides">
+        <div class="office active"><img src="furniture image/of1.webp" alt="Office Furniture" data-lang="product3_img_alt1"></div>
+        <div class="good"><img src="furniture image/of4.webp" alt="Office Furniture" data-lang="product3_img_alt2"></div>
+        <div class="office"><img src="furniture image/of5.webp" alt="Office Furniture" data-lang="product3_img_alt3"></div>
+        <div class="office"><img src="furniture image/of6.webp" alt="Office Furniture" data-lang="product3_img_alt4"></div>
+        <div class="office"><img src="furniture image/of7.webp" alt="Office Furniture" data-lang="product3_img_alt5"></div>
+        <div class="office"><img src="furniture image/ofice2.webp" alt="Office Furniture" data-lang="product3_img_alt6"></div>
+        <div class="office"><img src="furniture image/ofice3.webp" alt="Office Furniture" data-lang="product3_img_alt7"></div>
+    </div>
+    <div class="productdetails">
+        <h2 data-lang="product3_title">Office Furnitures</h2>
+        <hr>
+        <p data-lang="product3_desc">
+           Office furnitures combine modern office chairs, tables, cupboards, and drawers to luxuriously equip any workspace. Developed with locally sourced, durable materials, these products are long-lasting, user-friendly, and ergonomically designed for both youth and senior professionals.
+        </p>
+        <ul>
+            <li data-lang="product3_feature1">Flexible, movable seating</li>
+            <li data-lang="product3_feature2">Strong and durable for long-lasting use</li>
+            <li data-lang="product3_feature3">Soft and seat-friendly</li>
+            <li data-lang="product3_feature4">Luxurious posture-supporting design</li>
+        </ul>
+        <div class="purchase-links">
+            <a href="product.html" id="details" data-lang="product1_details">Product Details</a>
+            <a href="booking.html" id="Buy" data-lang="product1_buy">Buy Now</a>
+        </div>
+    </div>
+</div>
+
+<!-- Dining Furniture -->
+<div class="product-container">
+    <div class="product-slides">
+        <div class="office active"><img src="furniture image/dinning1.webp" alt="Dining Furniture" data-lang="product4_img_alt1"></div>
+        <div class="good"><img src="furniture image/dinning.jfif" alt="Dining Furniture" data-lang="product4_img_alt2"></div>
+        <div class="good"><img src="furniture image/dinning1.webp" alt="Dining Furniture" data-lang="product4_img_alt3"></div>
+        <div class="good"><img src="furniture image/dinning10.webp" alt="Dining Furniture" data-lang="product4_img_alt4"></div>
+        <div class="good"><img src="furniture image/dinning11.webp" alt="Dining Furniture" data-lang="product4_img_alt5"></div>
+        <div class="good"><img src="furniture image/dinning3.webp" alt="Dining Furniture" data-lang="product4_img_alt6"></div>
+        <div class="good"><img src="furniture image/dinning4.webp" alt="Dining Furniture" data-lang="product4_img_alt7"></div>
+        <div class="good"><img src="furniture image/dinning5.webp" alt="Dining Furniture" data-lang="product4_img_alt8"></div>
+        <div class="good"><img src="furniture image/dinning6.webp" alt="Dining Furniture" data-lang="product4_img_alt9"></div>
+        <div class="good"><img src="furniture image/dinning7.webp" alt="Dining Furniture" data-lang="product4_img_alt10"></div>
+        <div class="good"><img src="furniture image/dinning8.webp" alt="Dining Furniture" data-lang="product4_img_alt11"></div>
+        <div class="good"><img src="furniture image/dinning9.webp" alt="Dining Furniture" data-lang="product4_img_alt12"></div>
+    </div>
+    <div class="productdetails">
+        <h2 data-lang="product4_title">Dining Furnitures</h2>
+        <hr>
+        <p data-lang="product4_desc">
+           Dining furniture combines home, hotel, and dining facilities such as tables, chairs, and stools. Designed for comfort, durability, and style, our dining products ensure a premium experience while remaining budget-friendly.
+        </p>
+        <ul>
+            <li data-lang="product4_feature1">Flexible, movable seating</li>
+            <li data-lang="product4_feature2">Strong and durable for long-lasting use</li>
+            <li data-lang="product4_feature3">Soft and seat-friendly</li>
+            <li data-lang="product4_feature4">Luxurious posture-supporting design</li>
+        </ul>
+        <div class="purchase-links">
+           <a href="product.html" id="details" data-lang="product1_details">Product Details</a>
+            <a href="booking.html" id="Buy" data-lang="product1_buy">Buy Now</a>
+        </div>
+    </div>
+</div>
+
+<!-- Sideboard -->
+<div class="product-container">
+    <div class="productdetails">
+        <h2 data-lang="product5_title">Hand-Finished Solid Wood Sideboard</h2>
+        <hr>
+        <p data-lang="product5_desc">
+           This sideboard combines craftsmanship with utility. Featuring hand-applied finishes, brass hardware, and soft-close drawers, it offers storage with sophistication. Great for dining rooms or entryways, it pairs beautifully with statement lighting and curated décor.
+        </p>
+        <ul>
+            <li data-lang="product5_feature1">Expert craftsmanship with premium detailing</li>
+            <li data-lang="product5_feature2">Elegant brass hardware</li>
+            <li data-lang="product5_feature3">Smooth soft-close drawers</li>
+            <li data-lang="product5_feature4">Functional storage with a refined luxury look</li>
+        </ul>
+        <div class="purchase-links">
+            <a href="product.html" id="details" data-lang="product1_details">Product Details</a>
+            <a href="booking.html" id="Buy" data-lang="product1_buy">Buy Now</a>
+        </div>
+    </div>
+    <div class="product-slides">
+        <div class="office active"><img src="furniture image/board.webp" alt="Sideboard" data-lang="product5_img_alt1"></div>
+        <div class="good"><img src="furniture image/board1.webp" alt="Sideboard" data-lang="product5_img_alt2"></div>
+        <div class="good"><img src="furniture image/board2.webp" alt="Sideboard" data-lang="product5_img_alt3"></div>
+        <div class="good"><img src="furniture image/board3.webp" alt="Sideboard" data-lang="product5_img_alt4"></div>
+        <div class="good"><img src="furniture image/board4.webp" alt="Sideboard" data-lang="product5_img_alt5"></div>
+        <div class="good"><img src="furniture image/board5.webp" alt="Sideboard" data-lang="product5_img_alt6"></div>
+    </div>
+</div>
+
+<!-- Last Text Section -->
+<div class="lasttext">
+    <img src="furniture image/bed6.jpg" alt="Shop with us" data-lang="last_section_img">
+    <div class="last-content">
+        <h1 data-lang="last_section_title">Shop with us</h1>
+        <p data-lang="last_section_text">Get your luxury furniture today at a pocket-friendly price</p>
+        <a href="product.html" data-lang="last_section_button">Shop now</a>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-logo">
+            <img src="furniture image/luxary3.png" alt="Luxury Furnitures" data-lang="footer_logo_img">
+            <h1 data-lang="footer_logo_title">Luxury Furnitures</h1>
+        </div>
+
+        <div class="quick-links">
+            <h1 data-lang="footer_quick_links">Quick links</h1>
+            <div class="footer-links">
+                <a href="index.html" data-lang="menu_home">Home</a>
+                        <a href="product.html" data-lang="menu_products">Products</a>
+                        <a href="about.html" data-lang="menu_about">About</a>
+                        <a href="contact.html" data-lang="menu_contact">Contact</a>
+                        <a href="booking.html">Book</a>
+            </div>
+        </div>
+
+        <div class="social-network">
+            <h1 data-lang="footer_find_us">Find us</h1>
+            <div class="footer-network">
+                <a href="https://www.facebook.com/Luxuryfurniture120/"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://wa.me/25406145498"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://t.me/luxurylinefurniture"><i class="fa-brands fa-telegram"></i></a>
+                <a href="https://www.instagram.com/luxurylinefurniture/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/tag/luxuryfurniture"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://www.linkedin.com/company/luxuryfurniture"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.youtube.com/hashtag/luxuryfurniture"><i class="fa-brands fa-youtube"></i></a>
+                <a href="mailto:royferdinard8@gmail.com?subject=Hello&body=You%20want%20to%20shop"><i class="fa-solid fa-envelope"></i></a>
+                <a href="tel:254706145498"><i class="fa-solid fa-mobile"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-letter">
+            <h1 data-lang="footer_subscribe_title">Subscribe</h1>
+            <p data-lang="footer_subscribe_text">Subscribe to our newsletter to get updated with the latest products that we offer.</p>
+            <div class="footer-input-and-button">
+                <input type="email" placeholder="Enter email address" data-lang="footer_subscribe_input">
+                <button type="submit" data-lang="footer_subscribe_button"><i class="fa-solid fa-paperplane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <p class="copy" data-lang="footer_copy">&copy;2026 Luxury Furnitures. All Rights Reserved</p>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--script-->
+<script src="index.js"></script>
+</body>
+</html>

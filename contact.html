@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="title">luxary furnitures.about</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="head-container">
+        <div class="logo-container">
+            <a href="index.html">
+                <h1 data-lang="logo">Luxury Furnitures</h1>
+            </a>
+        </div>
+
+        <div class="lang-links">
+            <div class="links-container">
+                <button><i class="fas fa-bars"></i></button>
+                <nav class="menu">
+                     <a href="index.html" data-lang="menu_home">Home</a>
+                        <a href="product.html" data-lang="menu_products">Products</a>
+                        <a href="about.html" data-lang="menu_about">About</a>
+                        <a href="contact.html" data-lang="menu_contact">Contact</a>
+                        <a href="booking.html">Book</a>
+
+                </nav>
+            </div>
+
+            <div class="language">
+                <button class="language-btn" data-lang="language_btn">
+                    Lang&nbsp;<i class="fa-solid fa-angle-down"></i>
+                </button>
+
+                <div id="language-select">
+                    <button onclick="changeLanguage('en')" data-lang="lang_en">English</button>
+                    <button onclick="changeLanguage('kis')" data-lang="lang_kis">Kiswahili</button>
+                    <button onclick="changeLanguage('fr')" data-lang="lang_fr">French</button>
+                    <button onclick="changeLanguage('es')" data-lang="lang_es">Spanish</button>
+                    <button onclick="changeLanguage('chi')" data-lang="lang_chi">Chinese</button>
+                    <button onclick="changeLanguage('jpn')" data-lang="lang_jpn">Japanese</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+    <img src="furniture image/sofa3.webp" alt="">
+    <div class="hero-content">
+        <h1 data-lang="contact_hero_title">Contact Us</h1>
+        <p data-lang="contact_hero_text">
+            Get in touch with us for bespoke furniture, showroom visits, or inquiries.
+        </p>
+        <a href="product.html" data-lang="hero_button">Shop Now</a>
+    </div>
+</div>
+
+<!-- CONTACT PAGE -->
+<section class="contact-page">
+    <h1 class="page-title" data-lang="get_in_touch">Get in Touch</h1>
+    <hr>
+
+    <div class="cards-container">
+
+        <!-- CONTACT DETAILS CARD -->
+        <div class="card links-card">
+            <h2 data-lang="contact_details">Contact Details</h2>
+
+            <p><strong data-lang="address_label">Address:</strong> 244 Rongo, Rongo town, Kenya</p>
+            <p><strong data-lang="phone_label">Phone:</strong> +2547 0614 5498</p>
+            <p><strong data-lang="email_label">Email:</strong> info@luxuryfurniture.com</p>
+            <p><strong data-lang="hours_label">Business Hours:</strong> Mon – Sat | 9:00 AM – 6:00 PM</p>
+            <p><strong data-lang="sunday_label">Business Hours:</strong> Sunday | Closed</p>
+        </div>
+
+        <!-- FORM CARD -->
+        <div class="card form-card">
+            <h2 data-lang="send_message">Send a Message</h2>
+
+            <form>
+                <input type="text" data-lang-placeholder="full_name" placeholder="Full Name" required>
+                <input type="email" data-lang-placeholder="email_address" placeholder="Email Address" required>
+                <input type="tel" data-lang-placeholder="phone_number" placeholder="Phone Number">
+                <input type="text" data-lang-placeholder="subject" placeholder="Subject">
+                <textarea rows="5" data-lang-placeholder="your_message" placeholder="Your Message" required></textarea>
+                <button type="submit" data-lang="send_btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="map-container">
+        <h2 data-lang="our_location">Our Location</h2>
+        <hr>
+
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3162.938711111111!2d-122.08424948469164!3d37.42199927982598!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fb0b5c1a12345%3A0xabcdef1234567890!2sLuxury+Furniture!5e0!3m2!1sen!2sus!4v1678888888888!5m2!1sen!2sus" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</section>
+
+<!-- CTA -->
+<div class="lasttext">
+    <img src="furniture image/bed6.jpg" alt="">
+
+    <div class="last-content">
+        <h1 data-lang="lasttext_title">Shop with us</h1>
+        <p data-lang="lasttext_text">
+            Get your luxary furniture today at a pocket friendly price
+        </p>
+        <a href="product.html" data-lang="lasttext_button">Shop now</a>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-logo">
+            <img src="furniture image/luxary3.png" alt="">
+            <h1 data-lang="logo">Luxary Furnitures</h1>
+        </div>
+
+        <div class="quick-links">
+            <h1 data-lang="footer_quicklinks">Quick links</h1>
+            <div class="footer-links">
+               <a href="index.html" data-lang="menu_home">Home</a>
+                        <a href="product.html" data-lang="menu_products">Products</a>
+                        <a href="about.html" data-lang="menu_about">About</a>
+                        <a href="contact.html" data-lang="menu_contact">Contact</a>
+                        <a href="booking.html">Book</a>
+            </div>
+        </div>
+
+        <div class="social-network">
+            <h1 data-lang="footer_findus">Find us</h1>
+            <div class="footer-network">
+                <a href="https://www.facebook.com/Luxuryfurniture120/"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://wa.me/25406145498"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://t.me/luxurylinefurniture"><i class="fa-brands fa-telegram"></i></a>
+                <a href="https://www.instagram.com/luxurylinefurniture/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/tag/luxuryfurniture"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://www.linkedin.com/company/luxuryfurniture"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.youtube.com/hashtag/luxuryfurniture"><i class="fa-brands fa-youtube"></i></a>
+                <a href="mailto:royferdinard8@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                <a href="tel:254706145498"><i class="fa-solid fa-mobile"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-letter">
+            <h1 data-lang="footer_subscribe">Subscribe</h1>
+            <p data-lang="footer_subscribe_text">
+                Subscribe to our newsletter to get updated with the latest product that we offer.
+            </p>
+
+            <div class="footer-input-and-button">
+                <input type="email" placeholder="Enter email address">
+                <button type="submit"><i class="fa-solid fa-paperplane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <p class="copy" data-lang="footer_copy">
+        &copy;2026 Luxary Furnitures. All Right Reserves
+    </p>
+</footer>
+
+<script src="contact.js"></script>
+</body>
+</html>
